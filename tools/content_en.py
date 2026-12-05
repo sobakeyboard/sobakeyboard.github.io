@@ -3,43 +3,43 @@
 APP_NAME = "Soba Keyboard"
 NAV = {"features": "Features", "faq": "FAQ", "privacy": "Privacy"}
 
-HOME_TITLE = "Soba Keyboard · A keyboard that learns how you type"
-HOME_DESCRIPTION = "An Android keyboard for English, Korean and Japanese. It learns how you type on your phone, and nothing you write leaves it."
-HERO_TITLE = "A keyboard that learns how you type"
-HERO_BODY = "Soba Keyboard learns your typing habits right on your phone, and nothing you write leaves it."
-PILLS = ["Android", "English · 한국어 · 日本語", "No ads"]
+HOME_TITLE = "Soba Keyboard · No ads. No servers."
+HOME_DESCRIPTION = "An Android keyboard for English, Korean and Japanese. Custom themes, fonts and offline translation, and nothing you type leaves your phone."
+HERO_TITLE = "No ads. No servers."
+HERO_BODY = "A clean, customizable keyboard that adapts to your typing and keeps everything you write on your phone."
+PILLS = ["Android", "English · 한국어 · 日本語"]
 PLAY = "Get it on Google Play"
 SHOT_ALTS = [
-    "Learns how you type: fixes typos and adapts to your touch, on your device",
-    "Your typing stays on your phone: no ads, no servers",
-    "Just slide your finger: glide typing for English and Korean",
-    "Translate as you type: translation runs on your device",
-    "Make it yours: lots of themes, or design your own",
+    "No ads. No servers. What you type stays on your phone",
+    "Fewer typos, faster replies: Helko becomes Hello",
+    "Just slide to type: glide across the letters",
+    "Write in English, send in Korean: See you tomorrow becomes 내일 보자",
+    "Make every key feel like yours: themes and your own fonts",
 ]
 
 FEATURES_TITLE = "What it does"
 FEATURES = [
+    ("Make it yours", [
+        "Light, dark and pastel themes, or create your own with custom colors and photo backgrounds",
+        "Choose your own key font and adjust the keyboard's size and position",
+        "One-handed mode, a floating keyboard, and a split layout in landscape",
+        "A toolbar you arrange yourself: emoji search, emoticons, clipboard history, text editing, translation, voice input",
+    ]),
     ("Type faster, fix less", [
         "Next-word suggestions and autocorrect for English and Korean",
+        "Learns your touch: adapts to where you actually press each key, so fewer keys are missed",
         "Glide typing: slide across the keys without lifting your finger (English and Korean)",
         "Japanese kana-kanji conversion with predictive candidates",
-        "Learns your touch: adapts to where you actually press each key, so fewer keys are missed",
+    ]),
+    ("Translate as you type", [
+        "Write in your language and send in another, without leaving your chat",
+        "Translation runs on your device after a one-time language download",
     ]),
     ("Languages and layouts", [
         "English: QWERTY, QWERTZ, AZERTY, Dvorak, Colemak",
-        "Korean: Dubeolsik, Danmoeum, Cheonjiin, Naratgeul and Vega. Cheonjiin, Naratgeul and Vega are 12-key Korean layouts, each also available as a centered layout with flick input",
+        "Korean: Dubeolsik, Cheonjiin, Danmoeum, Naratgeul and Vega. Cheonjiin, Naratgeul and Vega are 12-key Korean layouts, each also available as a centered layout with flick input",
         "Japanese: 12-key flick, Romaji QWERTY",
         "Switch languages with one key or by sliding on the space bar",
-    ]),
-    ("Translate as you type", [
-        "Write in one language and send it in another, without leaving your chat",
-        "Translation runs on your device after a one-time language download",
-    ]),
-    ("Make it yours", [
-        "A variety of themes with light and dark colors, or design your own",
-        "Choose the key font and adjust the keyboard's size and position",
-        "One-handed mode, a floating keyboard, and a split layout in landscape",
-        "A toolbar you arrange yourself: emoji search, clipboard history, text editing, translation, voice input",
     ]),
 ]
 
