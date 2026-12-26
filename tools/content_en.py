@@ -113,7 +113,7 @@ FAQ_CONTACT_BODY = "Tap Send feedback on the app's home screen, or email {email}
 POLICY_TITLE = "Soba Keyboard Privacy Policy"
 POLICY_DESCRIPTION = "How Soba Keyboard handles information."
 POLICY = """<h1>Soba Keyboard Privacy Policy</h1>
-<p class="meta">Effective date: December 4, 2026</p>
+<p class="meta">Effective date: December 26, 2026</p>
 
 <p>This policy explains how the Android app <strong>Soba Keyboard</strong> (package <code>com.sobakeyboard</code>) handles information.</p>
 
@@ -121,7 +121,7 @@ POLICY = """<h1>Soba Keyboard Privacy Policy</h1>
 <ul>
   <li>The developer runs no servers and never receives what you type with the keyboard.</li>
   <li>Personal data such as learned words, text shortcuts, and clipboard history stays on your device.</li>
-  <li>Translation, key fonts, and crash statistics use Google services, described below.</li>
+  <li>Translation, key fonts, and crash statistics use Google services, and GIFs use KLIPY, described below.</li>
   <li>The developer receives an email and diagnostic information only when you send them with <em>Send feedback</em>.</li>
 </ul>
 
@@ -130,9 +130,9 @@ POLICY = """<h1>Soba Keyboard Privacy Policy</h1>
 <ul>
   <li>Learned words, word suggestion history, and words you hid from suggestions</li>
   <li>Email addresses you typed (for completion in email fields)</li>
-  <li>Text shortcuts and your personal dictionary</li>
+  <li>Text shortcuts and your user dictionary</li>
   <li>Clipboard history</li>
-  <li>Touch habit history (where you press keys, used to reduce typos)</li>
+  <li>Learned touch positions (where you press keys, used to reduce typos)</li>
   <li>Japanese conversion learning history</li>
 </ul>
 <p>In password fields, fields that ask keyboards not to learn (such as incognito mode), and on the lock screen, the keyboard does not learn words or show personal data.</p>
@@ -142,9 +142,9 @@ POLICY = """<h1>Soba Keyboard Privacy Policy</h1>
 
 <h2>Permissions</h2>
 <ul>
-  <li><strong>Microphone:</strong> used only when you tap the voice input button. Speech is converted to text by on-device speech recognition; recordings are not saved or sent to the developer. If on-device recognition is unavailable, the keyboard may hand off to another voice input method you installed, whose own policy then applies.</li>
+  <li><strong>Microphone:</strong> used only when you tap the voice typing button. Speech is converted to text by on-device speech recognition; recordings are not saved or sent to the developer. If on-device recognition is unavailable, the keyboard may hand off to another voice input method you installed, whose own policy then applies.</li>
   <li><strong>Vibration:</strong> used for key press feedback.</li>
-  <li><strong>Internet:</strong> used by the Google services below.</li>
+  <li><strong>Internet:</strong> used by the Google services and KLIPY below.</li>
 </ul>
 
 <h2>Google services</h2>
@@ -155,26 +155,33 @@ POLICY = """<h1>Soba Keyboard Privacy Policy</h1>
 </ul>
 <p>This information is processed under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The developer does not sell or share it.</p>
 
+<h2 id="gif">GIFs (KLIPY)</h2>
+<p>GIFs are provided by KLIPY (Kikliko, Inc., United States). After you tap <em>Continue</em> in the notice shown when you first open the GIF screen, your device sends KLIPY your search terms or chosen category, the GIFs you view, the IDs of GIFs you send or recently sent, your IP address, and the app's display language and region while you use the screen. The developer does not receive this information. Nothing else you type is sent. The IDs of recently sent GIFs are stored on your device.</p>
+<p>This information is processed under the <a href="https://klipy.com/support/privacy-policy">KLIPY Privacy Policy</a>. KLIPY states that it may use information such as search terms, content viewed, and approximate location derived from IP address for advertising. Soba Keyboard does not show KLIPY ads and is developed independently of KLIPY.</p>
+
 <h2 id="contact-us">Send feedback</h2>
-<p>When you tap <em>Send feedback</em> on the settings app's home screen, your email app opens a message addressed to the developer with a diagnostic file attached. Nothing is sent until you tap send yourself, and you can remove the attachment before sending. The diagnostic file contains:</p>
+<p>When you tap <em>Help &amp; feedback → Send feedback</em> on the settings app's home screen, your email app opens a message addressed to the developer with a diagnostic file attached. Nothing is sent until you tap send yourself, and you can remove the attachment before sending. The diagnostic file contains:</p>
 <ul>
   <li>App version, device model, Android version, and system languages</li>
   <li>Display information: size and density, font size, posture (such as folded or unfolded), navigation mode, and whether dark mode is on</li>
   <li>Whether Soba Keyboard is the selected keyboard (if not, the package name of the selected keyboard app)</li>
-  <li>A summary of keyboard settings: the languages and layouts you use, the keyboard mode, and whether you changed the theme, font or effects</li>
-  <li>Records of how the app exited (time, reason, memory use) and crash summaries (error type and code location)</li>
+  <li>A summary of keyboard settings: the languages and layouts you use, the keyboard mode, whether you changed the theme, font or effects, the theme's light or dark setting, and whether the theme has a photo</li>
+  <li>Records of how the app exited (time, reason, memory use) and summaries of crashes and times it stopped responding (error type and code location)</li>
+  <li>Records of the keyboard starting in safe mode after stopping repeatedly (time, level, number of stops)</li>
+  <li>Keyboard engine errors (type, count, code location)</li>
+  <li>Records of pressing the Send, Search or Go key in an empty text field (time, key, whether the app you were using responded)</li>
 </ul>
 <p>It does not contain anything you typed, learned words, text shortcuts, clipboard history, or theme names and photos. The email reaches the developer's Gmail account together with what you wrote and your email address. We use it only to solve the problem and delete it once the problem is solved.</p>
 
 <h2>Retention and deletion</h2>
 <ul>
   <li>Information on your device stays there until you delete it or uninstall the app; uninstalling removes all of it.</li>
-  <li>In the settings app, under <em>Dictionary &amp; learning</em>, <em>Delete word learning history</em> and <em>Delete touch habit history</em> erase learned data; text shortcuts, the personal dictionary, and clipboard history can be deleted from their own screens.</li>
+  <li>In the settings app, under <em>Dictionary &amp; learning</em>, <em>Delete learned words and data</em> and <em>Delete learned touch positions</em> erase learned data; text shortcuts, the Japanese user dictionary, and clipboard history can be deleted from their own screens.</li>
   <li>The developer keeps none of your information other than feedback emails. To have an email you sent deleted sooner, contact us below.</li>
 </ul>
 
 <h2>Children</h2>
-<p>The app can be used by people of any age and does not collect information about children.</p>
+<p>The app can be used by people of any age and does not collect information about children. However, KLIPY does not offer its services to children under 13 (or under 16 for residents of the European Union, United Kingdom, Liechtenstein, Norway, or Iceland), and people under 18 may use them only with a parent or guardian.</p>
 
 <h2>Changes</h2>
 <p>Changes are posted on this page with a new effective date. The change history is public in the <a href="{history}">repository</a>.</p>
