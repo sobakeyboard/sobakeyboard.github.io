@@ -3,86 +3,86 @@
 APP_NAME = "Soba Keyboard"
 NAV = {"features": "Features", "faq": "FAQ", "privacy": "Privacy"}
 
-HOME_TITLE = "Soba Keyboard · No ads. No servers."
-HOME_DESCRIPTION = "An Android keyboard for English, Korean and Japanese. Custom themes, fonts and offline translation, and nothing you type leaves your phone."
-HERO_TITLE = "No ads. No servers."
-HERO_BODY = "A clean, customizable keyboard that adapts to your typing and keeps everything you write on your phone."
+HOME_TITLE = "Soba Keyboard · No ads. Private typing."
+HOME_DESCRIPTION = "An Android keyboard for English, Korean and Japanese. Type privately, with no ads. Auto-correction and translation run on your device."
+HERO_TITLE = "No ads. Private typing."
+HERO_BODY = "Auto-correction and translation run on your device. Make the keyboard look the way you want, and keep the layout you're used to, whether it's QWERTY, QWERTZ, AZERTY, Dvorak, or Colemak."
 PILLS = ["Android", "English · 한국어 · 日本語"]
 PLAY = "Get it on Google Play"
 SHOT_ALTS = [
-    "No ads. No servers. What you type stays on your phone",
-    "Fewer typos, faster replies: Helko becomes Hello",
-    "Just slide to type: glide across the letters",
-    "Write in English, send in Korean: See you tomorrow becomes 내일 보자",
-    "Make every key feel like yours: themes and your own fonts",
+    "No ads. Private typing. Soba processes text on your device",
+    "Fix typos automatically: Thnaks becomes Thanks",
+    "Seven letters, one swipe: slide your finger to type “excited”",
+    "Your keyboard, your style: customize your background, colors and key shapes",
+    "Type in English, reply in Korean: See you tomorrow becomes 내일 보자",
 ]
 
 FEATURES_TITLE = "What it does"
 FEATURES = [
-    ("Make it yours", [
-        "Light, dark and pastel themes, or create your own with custom colors and photo backgrounds",
-        "Choose your own key font and adjust the keyboard's size and position",
-        "One-handed mode, a floating keyboard, and a split layout in landscape",
-        "A toolbar you arrange yourself: emoji search, emoticons, clipboard history, text editing, translation, voice input",
+    ("Fast, accurate typing", [
+        "Next-word suggestions and auto-correction",
+        "Touch correction that adjusts to where you usually tap",
+        "Glide typing to write a word without lifting your finger",
+        "Japanese kana-kanji conversion with predictions",
     ]),
-    ("Type faster, fix less", [
-        "Next-word suggestions and autocorrect for English and Korean",
-        "Learns your touch: adapts to where you actually press each key, so fewer keys are missed",
-        "Glide typing: slide across the keys without lifting your finger (English and Korean)",
-        "Japanese kana-kanji conversion with predictive candidates",
+    ("Customize your keyboard", [
+        "Light, dark, and pastel themes, or make your own with any color or photo you like",
+        "Use your own key font, and change the keyboard's size and position",
+        "One-handed mode, floating keyboard, and split keyboard in landscape",
+        "Choose what goes on your toolbar: emoji search, emoticons, clipboard history, text editing, translation, and voice typing",
     ]),
-    ("Translate as you type", [
-        "Write in your language and send in another, without leaving your chat",
-        "Translation runs on your device after a one-time language download",
+    ("Translate as you chat", [
+        "Type in English and your message is translated right in the chat",
+        "Works offline once you've downloaded a language",
     ]),
     ("Languages and layouts", [
         "English: QWERTY, QWERTZ, AZERTY, Dvorak, Colemak",
-        "Korean: Dubeolsik, Cheonjiin, Danmoeum, Naratgeul and Vega. Cheonjiin, Naratgeul and Vega are 12-key Korean layouts, each also available as a centered layout with flick input",
+        "Korean: QWERTY (Dubeolsik), Chunjiin, Single-vowel, Naratgul, Vega",
         "Japanese: 12-key flick, Romaji QWERTY",
-        "Switch languages with one key or by sliding on the space bar",
+        "Tap the language key or slide the space bar to switch languages",
     ]),
 ]
 
-PRIVACY_TITLE = "Private by design"
+PRIVACY_TITLE = "Privacy"
+PRIVACY_FIRST = True
 PRIVACY_POINTS = [
-    "The developer runs no servers and never receives what you type",
-    "Learned words, text shortcuts and clipboard history are stored only on your device, encrypted",
-    "Learning stops automatically in password fields, incognito fields and on the lock screen",
-    "Voice input uses on-device speech recognition",
+    "Learned words, text shortcuts, and clipboard history are encrypted and stored only on your device",
+    "No learning in password fields, in incognito fields, or on the lock screen",
+    "Voice typing uses on-device speech recognition",
 ]
 PRIVACY_LINK = "Read the privacy policy"
 
-HELP_TITLE = "Help and feedback"
+HELP_TITLE = "Help &amp; feedback"
 HELP_FAQ_TITLE = "FAQ"
 HELP_FAQ_BODY = "Turning the keyboard on, changing languages and layouts, translation, deleting learned data"
 HELP_FAQ_LINK = "Read the FAQ"
 HELP_CONTACT_TITLE = "Send feedback"
-HELP_CONTACT_BODY = "Tap Send feedback at the bottom of the app's home screen. It writes an email with a diagnostic file attached, which helps us find the problem."
+HELP_CONTACT_BODY = "Tap Help &amp; feedback → Send feedback at the bottom of the app's home screen. It writes an email with a diagnostic file attached, which helps us find the problem."
 
 FAQ_TITLE = "Frequently asked questions"
-FAQ_DESCRIPTION = "Turning on Soba Keyboard, languages and layouts, translation, voice input, learned data and how to contact us"
+FAQ_DESCRIPTION = "Turning on Soba Keyboard, languages and layouts, translation, voice typing, learned data and how to contact us"
 FAQ = [
     ("How do I turn the keyboard on?", """
 <p>Open the Soba Keyboard app and follow the two steps:</p>
 <ol>
-<li><strong>Turn on the keyboard</strong>: turn on Soba Keyboard in system settings, then come back.</li>
-<li><strong>Set as default keyboard</strong>: choose Soba Keyboard from the list.</li>
+<li><strong>Enable Soba Keyboard</strong>: turn on Soba Keyboard in system settings, then come back.</li>
+<li><strong>Choose Soba Keyboard</strong>: choose Soba Keyboard from the list.</li>
 </ol>
 <p>The warning shown when you turn it on (saying the keyboard may collect what you type) is the same message Android shows for every keyboard. Soba Keyboard never sends what you type to the developer.</p>
 """),
     ("How do I add and switch languages?", """
-<p>In the app, go to <strong>Languages &amp; layouts → Add a language</strong> to turn on English, Korean or Japanese.</p>
+<p>In the app, go to <strong>Languages → Add language</strong> to turn on English, Korean or Japanese.</p>
 <p>While typing, tap the globe-shaped language key or slide the space bar left or right. Touch and hold the language key to pick one of your languages directly.</p>
 """),
-    ("Where do I change the layout, such as QWERTY or Cheonjiin?", """
-<p>In the app, open <strong>Languages &amp; layouts</strong>, tap a language, and choose under <strong>Keyboard layout</strong>.</p>
+    ("Where do I change the layout, such as QWERTY or Chunjiin?", """
+<p>In the app, open <strong>Languages</strong>, tap a language, and choose under <strong>Layout</strong>.</p>
 <p>To use a different layout in portrait and landscape, set it on the same screen.</p>
 """),
     ("How do I translate? Does it need the internet?", """
 <p>Tap the translate button on the toolbar above the keys. The first time you use a language, it is downloaded once, which needs the internet. After that, translation runs on your device.</p>
 <p>If you don't see the translate button, it is under More (•••) on the toolbar. Tap <strong>Edit</strong> there to move the tools you use most onto the toolbar.</p>
 """),
-    ("How is voice input handled?", """
+    ("How is voice typing handled?", """
 <p>Tap the microphone button on the toolbar (or under More •••). If your device has a speech recognition language pack for that language, speech is turned into text on your device and never leaves it. You can install language packs in the app under <strong>Voice typing</strong>.</p>
 <p>On devices that can't use language packs, the keyboard hands off to another voice input app you installed, and that app's policy applies.</p>
 """),
@@ -91,24 +91,24 @@ FAQ = [
 """),
     ("The keyboard appears without my theme, or with default settings", """
 <p>If the keyboard stops repeatedly, it first starts without your theme, font and effects so you can keep typing. If it still stops, it starts with default settings.</p>
-<p>When the keyboard restarts, it tries your settings again once and returns to them if nothing goes wrong. If it doesn't, a notice appears on the app's home screen where you can reset. Learned words, text shortcuts, your dictionary and your themes are kept.</p>
+<p>When the keyboard restarts, it tries your settings again once and returns to them if nothing goes wrong. If it doesn't, a notice appears on the app's home screen where you can reset. Learned words, text shortcuts, your user dictionary and your themes are kept.</p>
 <p>Please let us know with <strong>Send feedback</strong> so we can fix it.</p>
 """),
-    ("How do I delete learned words or touch habits?", """
-<p>In the app, open <strong>Dictionary &amp; learning</strong> and tap <strong>Delete word learning history</strong> or <strong>Delete touch habit history</strong>.</p>
-<p>Text shortcuts and the personal dictionary can be deleted on their own screens, and clipboard history on the keyboard's clipboard screen.</p>
+    ("How do I delete learned words or touch positions?", """
+<p>In the app, open <strong>Dictionary &amp; learning</strong> and tap <strong>Delete learned words and data</strong> or <strong>Delete learned touch positions</strong>.</p>
+<p>Text shortcuts and the Japanese user dictionary can be deleted on their own screens, and clipboard history on the keyboard's clipboard screen.</p>
 """),
     ("Does anything I type leave my phone?", """
 <p>No. The developer runs no servers and never receives what you type. Learned words, text shortcuts and clipboard history are stored only on your device, encrypted.</p>
-<p>Features that use Google services, such as downloading translation languages, are described in the <a href="/privacy/">privacy policy</a>.</p>
+<p>The exception is GIF search, which sends your search terms to KLIPY. Features that use Google services, such as downloading translation languages, are described in the <a href="/privacy/">privacy policy</a>.</p>
 """),
     ("How do I report a problem?", """
-<p>Tap <strong>Send feedback</strong> at the bottom of the app's home screen. Your email app opens a message to the developer with a diagnostic file attached that helps us find the problem. Please describe what happened and send it.</p>
+<p>Tap <strong>Help &amp; feedback → Send feedback</strong> at the bottom of the app's home screen. Your email app opens a message to the developer with a diagnostic file attached that helps us find the problem. Please describe what happened and send it.</p>
 <p>The diagnostic file contains nothing you typed and no personal data. See the <a href="/privacy/#contact-us">privacy policy</a> for what it includes.</p>
 """),
 ]
 FAQ_CONTACT_TITLE = "Didn't find your answer?"
-FAQ_CONTACT_BODY = "Tap Send feedback on the app's home screen, or email {email}."
+FAQ_CONTACT_BODY = "Tap Help &amp; feedback → Send feedback on the app's home screen, or email {email}."
 
 POLICY_TITLE = "Soba Keyboard Privacy Policy"
 POLICY_DESCRIPTION = "How Soba Keyboard handles information."
