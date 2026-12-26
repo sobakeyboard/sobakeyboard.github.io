@@ -86,7 +86,11 @@ def home(lang, c):
         for title, items in c.FEATURES
     )
     pills = "".join(f'<span class="pill">{p}</span>' for p in c.PILLS)
-    privacy = "".join(f"<li>{x}</li>" for x in c.PRIVACY_POINTS)
+    points = "".join(f"<li>{x}</li>" for x in c.PRIVACY_POINTS)
+    features = f'<section class="block" id="features"><h2>{c.FEATURES_TITLE}</h2><div class="grid">{cards}</div></section>'
+    privacy = f'<section class="privacy" id="privacy"><h2>{c.PRIVACY_TITLE}</h2><ul>{points}</ul><a href="{url(lang, "privacy")}">{c.PRIVACY_LINK}</a></section>'
+    # 스토어 첫 장이 개인정보를 내세우는 언어는 개인정보 묶음을 기능보다 먼저 둔다.
+    sections = "\n".join([privacy, features] if c.PRIVACY_FIRST else [features, privacy])
     body = f"""<main>
 <div class="hero">
 <img class="icon" src="/assets/icon-512.png" alt="{c.APP_NAME}" width="104" height="104">
@@ -97,8 +101,7 @@ def home(lang, c):
 </div>
 <div class="shots">{shots}</div>
 <div class="wrap">
-<section class="block" id="features"><h2>{c.FEATURES_TITLE}</h2><div class="grid">{cards}</div></section>
-<section class="privacy" id="privacy"><h2>{c.PRIVACY_TITLE}</h2><ul>{privacy}</ul><a href="{url(lang, 'privacy')}">{c.PRIVACY_LINK}</a></section>
+{sections}
 <section class="block" id="help"><h2>{c.HELP_TITLE}</h2><div class="help">
 <div class="card"><h3>{c.HELP_FAQ_TITLE}</h3><p>{c.HELP_FAQ_BODY}</p><a class="go" href="{url(lang, 'faq')}">{c.HELP_FAQ_LINK}</a></div>
 <div class="card"><h3>{c.HELP_CONTACT_TITLE}</h3><p>{c.HELP_CONTACT_BODY}</p><a class="go" href="mailto:{EMAIL}">{EMAIL}</a></div>
